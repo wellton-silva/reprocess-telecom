@@ -15,7 +15,7 @@ async function salvarResultadoApi() {
     const response = await fetch(url, {
       method: "POST",
       headers: {
-        "Authorization": "Basic YTM4NWZhMThlNjllNGZiMjhkNmNiODcwMDYwYmIzYzU6cElOY0lHUGRYM1J0RlVVT2hFdExOR3QzcTRRWmVMTldnbUltZGx1Yw==",
+        "Authorization": "Basic ***",
         "Content-Type": "application/json"
       },
       body: JSON.stringify(body)

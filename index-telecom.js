@@ -4,7 +4,7 @@ const axios = require("axios");
 
 // --- Configuration ---
 const API_URL = "https://api.escale.com.br/telecom/order/retry";
-const TOKEN = "YTM4NWZhMThlNjllNGZiMjhkNmNiODcwMDYwYmIzYzU6cElOY0lHUGRYM1J0RlVVT2hFdExOR3QzcTRRWmVMTldnbUltZGx1Yw==";
+const TOKEN = "***";
 const REQUESTS_PER_MINUTE = 6;
 const RATE_LIMIT_DELAY_MS = 30 * 1000; // 60 seconds for rate limit errors
 const REGULAR_INTERVAL_MS = (60 / REQUESTS_PER_MINUTE) * 1000; // e.g., 10000ms for 6 RPM
