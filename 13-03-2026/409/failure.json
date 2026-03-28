@@ -1,0 +1,2005 @@
+[
+  {
+    "sessionId": "cmmjtmqwr00qjwpq9g0lohxwu",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "40b44a79-d180-4f4b-91f9-6ba9aa87faa7",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:14:31.298Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "d8ea94fa-9e69-470c-95e7-ceda237f246a",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "9d3566f9-7c7c-4902-94f4-4afd12c77a39",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:14:51.562Z"
+        }
+      ],
+      "order": "69b3f324fb3d14659e3d858d"
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "f2f66898-0128-42d4-8d60-9a443cd4bae4-1772462665430",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "2ac4ea06-f5f8-4a2e-94fe-7bd3a56b4dab",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:15:02.127Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "80bc85ff-aae1-41bc-9532-e2e47b472708-1772480120237",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "50940706-fb4a-45e3-bf76-9c407e699e30",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "phoneManagerError": {
+      "statusCode": 500,
+      "error": {}
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:15:11.304Z"
+        },
+        {
+          "statusCode": 409,
+          "source": "Phone Manager API",
+          "createdAt": "2026-03-13T19:15:12.453Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmmavkxpg00jjo8q925dweqi1",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "bbe19cd1-5acd-4e4f-8681-891ab46c96ec",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:15:21.461Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmmnklp3l00qynzq9am1jcdi3",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "1e2a1bd2-f622-4911-aa3b-7c58e5d0db68",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:16:14.082Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmm9rhtzg004rk2q9fxs5297k",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "60b30f6a-0ce8-459f-9da6-692c5ca0a351",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:16:33.637Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmlti9q9t0054iiq92lfl7za7",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "b795c9d5-b892-49b1-a425-0e161264f749",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:16:43.388Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmmjcckdp0076sbq9039yetak",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "7be3280d-df23-411b-b72d-aaced06c3de8",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:16:53.276Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmmnult0f00ojgoq9hww36is5",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "fefdf6d4-9384-4f92-9d9a-1624c060f518",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:17:14.041Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmmddiq4z018dw2q9brzy48um",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "7ef67b15-249c-4c96-ad72-1563aa1f2c7b",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:17:23.076Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmmkput6r0039xoq9ay6e77ua",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "55e45645-4cb5-4731-b263-4aab0b5c7ffc",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:18:04.797Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmm879qcg006x2bq90zse19ol",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "ced9f8cb-fbae-44bd-afa7-f4080b601fe9",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:18:25.140Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmlqyf0zw00udl5q9bmb3dij0",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "2bbd670f-7ff8-4dd9-822f-cf3334bdc67b",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "phoneManagerError": {
+      "statusCode": 500,
+      "error": {}
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:18:34.170Z"
+        },
+        {
+          "statusCode": 409,
+          "source": "Phone Manager API",
+          "createdAt": "2026-03-13T19:18:34.634Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmm9nqshj00hlymq91gd62fvr",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "1167c6de-a1a2-4c7f-bbeb-5a435745dbe0",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:18:44.500Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmmc9fqh900ae1aq9h2mce76a",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "f2f89fa7-cdb2-4937-860b-24c95af51864",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:18:54.510Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "f0bf7114-09e7-45a2-bba1-cc14c8fe030f-1772728470916",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "bd120a4e-db3f-42ff-baf9-da2aea45df5f",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:19:04.542Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmm9mjazm0002kjq93oo63hru",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "926a1f9a-07f0-441b-be3f-2cf41bc7a156",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:20:17.994Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmmnmxbcc00xkg7q9givucy3j",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "739aa04c-5afd-406a-bbd0-22f026a96fca",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:20:27.770Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmmb3zw6m00mmugq9cc6834si",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "c8bcf4f1-ecca-47d0-a878-7ee6c2fe021d",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:20:36.910Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmmnidr6m00kyefq984a7hf02",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "fa56dc1e-61be-46a6-b466-e6a7c44f05d2",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "phoneManagerError": {
+      "statusCode": 500,
+      "error": {}
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:20:47.279Z"
+        },
+        {
+          "statusCode": 409,
+          "source": "Phone Manager API",
+          "createdAt": "2026-03-13T19:20:47.830Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmmmg3ycg0080jtq98oqj5p0f",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "9f080440-b5fc-4667-a800-d052161712fc",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:20:57.135Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmml36f920074igq91zj2hkgu",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "ba36601f-c090-45f7-85c9-7f2f9d18ebcb",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:21:07.141Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "98023068-da4e-45d1-af3e-e3beab8497ee-1772553132373",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "298d40cf-540e-4602-a37b-966f22f87882",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:21:17.565Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmm93wx1w002d58q90sc30jdq",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "545704de-92fb-4c14-852e-f5ccb072003e",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:22:09.827Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "656bfd2e-f231-4a30-8696-548361ca198b-1773167373384",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "32ceb39f-1bf6-4e23-8f0b-f731c29ad79d",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:22:19.416Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "7a4a18d5-3672-4cef-8e4c-82a7fc70a6a2",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "42406573-8bb9-4782-ba2c-c2ef38291df6",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:22:39.386Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmm6vjvrk003c6zq9emjwg7pd",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "711f683a-2c94-47aa-a95c-b605b15933d1",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:22:50.377Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmm6vkao2000w4wq9bxd67nxk",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "c0d21dcc-7ca4-42dc-852f-7f89bcbcf6a5",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:23:10.184Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmmdj9h7l00hahlq98n0nbxmm",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "1def2174-d0d2-4653-8d3d-3efe7c458e28",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:23:50.305Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "75d4d9f1-2bac-4f65-ad3d-d8d6c830cfe9-1773143054953",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "4db4ad51-e522-41ca-b3e4-c2d86caf4c01",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:24:32.462Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmmhoxd0m004skeq99kntbldw",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "81c3198e-f41a-4dc3-ba12-50a60ca6ea49",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:24:41.883Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmml75q5w00cz29q9hdawd78c",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "60a00d89-21f1-4298-99ec-5aafcf352a8d",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "phoneManagerError": {
+      "statusCode": 500,
+      "error": {}
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:24:51.395Z"
+        },
+        {
+          "statusCode": 409,
+          "source": "Phone Manager API",
+          "createdAt": "2026-03-13T19:24:51.961Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmmkjojme0154wpq9asiza9h1",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "1c92813b-4a86-41d7-b1da-db4baa7a507e",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:25:01.553Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmmnwfvfg00j74kq99fnbgbck",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "a83986a6-4351-4d8a-b848-a48f64a8f0ae",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:25:11.787Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "afdb491f-6c34-4209-9492-3ea079597ebe-1772647760673",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "5504aadb-9176-45b2-8bfe-3dc3226f523b",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:25:21.961Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmmk1uz8q0134wpq955ob7q3s",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "f3b1fea8-521a-48bf-bde1-a46b7d6bf3da",
+      "error": {
+        "httpCode": "401",
+        "errorCode": "401-003",
+        "message": "Order cannot be processed",
+        "detailedMessage": "id: 69b464acc00df66630db697f",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 401
+    },
+    "phoneManagerError": {
+      "statusCode": 500,
+      "error": {}
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 401,
+          "source": "Claro API",
+          "message": "Order cannot be processed | id: 69b464acc00df66630db697f",
+          "createdAt": "2026-03-13T19:25:33.121Z"
+        },
+        {
+          "statusCode": 500,
+          "source": "Phone Manager API",
+          "createdAt": "2026-03-13T19:25:33.549Z"
+        }
+      ]
+    },
+    "statusCode": 401
+  },
+  {
+    "sessionId": "cmmjaqxlu00at0uq9bw798p6l",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "822dce88-112f-4b43-af14-fe10a00a90f7",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:26:14.658Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "115aa21f-267c-4220-b3c9-001c9336685d-1772892866548",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "9c32b88b-d2c2-4b3e-b027-3fd9991a884a",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:26:23.706Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmmo2hs8w00f6roq90zcu3215",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "fe75163d-ecb7-4fde-a15c-12500cbbe0ff",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:26:33.816Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmmf4pc2h009nzvq99rbo5v8g",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "5e363406-9ab7-4c24-ada6-b45ff18a495d",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:26:43.621Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "98023068-da4e-45d1-af3e-e3beab8497ee-1772553412601",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "2e9e72b6-214e-4b05-bd57-5ade273e096a",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:26:53.466Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmmnf75nl00pnuqq9bki6gytg",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "3938c93c-063d-48c7-95d2-515291a201a2",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:27:04.059Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmmfc6ilf00chlwq9bykza50b",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "ef3cefdf-7dfd-4a3d-ae40-8c445ef18a46",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:28:28.406Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmmkmujiu010404q91u7fduld",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "65e5640d-1b12-4c85-a468-f43035601061",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:28:37.962Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmm8wwo1g00938rq98hgubsje",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "2ea6996f-d064-4139-ad8f-d3b157e0d4bf",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:29:08.416Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmmi41tqk0085keq97jzl6kyq",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "7edf914e-8f70-41a7-bd63-f79f73f7a9bd",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:29:17.418Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmmc7hz0h00cig9q9fuxn26md",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "7d6e49b3-942d-43d2-848a-5a15f3f7f076",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:29:27.758Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmm983j3b009rg5q99bbb2gnk",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "d2e96198-4d69-4735-ad3c-0c5cb1ee2ac3",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:29:37.904Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmm11eid0008146q90uuu3296",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "2c773bab-fca7-47d0-8050-bccffd79b339",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:29:48.174Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmmc8ekjf002berq95hhscsqa",
+    "error": [
+      "Request failed with status code 500"
+    ],
+    "details": {
+      "statusCode": 500,
+      "mimeType": "application/json",
+      "errorSource": "Phone Manager API",
+      "kind": "landline",
+      "content": {
+        "phoneManagerError": {
+          "statusCode": 500,
+          "error": {}
+        },
+        "payload": {
+          "user": {
+            "name": "Rosane Calumbi",
+            "cpf": "09752467717",
+            "rg": "127445401",
+            "motherName": "Elizabeth de Oliveira calumbi",
+            "email": "rosanecalumbi2023@gmail.com",
+            "birthDate": "1977-08-05",
+            "phone": {
+              "area": "21",
+              "number": "66667222"
+            },
+            "currentProvider": "",
+            "additionalPhone": {
+              "area": "21",
+              "number": "66667222"
+            },
+            "address": {
+              "zipcode": "21520360",
+              "typeViability": "CEP+NUM",
+              "valueStream": "C1",
+              "street": "Rua Palas",
+              "neighborhood": "Pavuna",
+              "city": "Rio de Janeiro",
+              "citySegment": "grandes_mercados",
+              "state": "RJ",
+              "number": "561",
+              "complement": "FUNDOS -",
+              "hp": "844892814"
+            },
+            "marketingDelivery": {
+              "sms": false,
+              "email": false,
+              "voice": false,
+              "call": false
+            }
+          },
+          "order": {
+            "products": [
+              {
+                "packageId": "3228",
+                "externalId": "435",
+                "sku": "600 Mega com Globoplay incluso",
+                "kind": "internet",
+                "name": "600 Mega com Globoplay incluso",
+                "price": "9990",
+                "additionalProducts": [
+                  {
+                    "name": "Instalação grátis",
+                    "price": 0,
+                    "id": 513
+                  },
+                  {
+                    "name": "Wi-Fi grátis",
+                    "price": 0,
+                    "id": 90
+                  },
+                  {
+                    "name": "Claro Banca",
+                    "price": 0,
+                    "id": 868
+                  },
+                  {
+                    "name": "Globoplay",
+                    "price": 0,
+                    "id": 695
+                  },
+                  {
+                    "name": "Claro Vídeo",
+                    "price": 0,
+                    "id": 639
+                  },
+                  {
+                    "name": "SKEELO",
+                    "price": 0,
+                    "id": 640
+                  },
+                  {
+                    "name": "McAfee",
+                    "price": 0,
+                    "id": 641
+                  }
+                ],
+                "promotions": []
+              }
+            ],
+            "payment": {
+              "electronicInvoicing": false,
+              "invoiceEmail": "rosanecalumbi2023@gmail.com",
+              "paymentDay": 8,
+              "directDebit": false,
+              "debitDetails": {
+                "bankNumber": "",
+                "agencyNumber": "",
+                "accountNumber": "",
+                "accountDigit": "0"
+              },
+              "loyalty": true,
+              "installationFee": 0,
+              "registrationFee": {
+                "inAdvance": false,
+                "payments": 1,
+                "value": 0
+              }
+            },
+            "acceptTermsGeneral": true,
+            "schedule": [
+              {
+                "date": "2026-03-06",
+                "period": 1
+              },
+              {
+                "date": "2026-03-07",
+                "period": 1
+              }
+            ]
+          },
+          "tracking": {
+            "sessionId": "cmmc8ekjf002berq95hhscsqa",
+            "leadSource": {
+              "env": "production",
+              "source": "whatsapp_claro_typebot",
+              "teamId": "34",
+              "sellerId": "1751"
+            },
+            "leadId": "f6f9f1df-461e-454f-a88b-e60b3951045f"
+          },
+          "customData": {
+            "catalogType": "net",
+            "regionId": "038",
+            "affiliateId": "qLbW*2u2y"
+          },
+          "checkSum": "XpTocRrVZ274g2a/nML+tB+nGMS+EvfdJzO6kys3rBE=",
+          "status": "FAILED",
+          "responseStatus": {
+            "isValid": true,
+            "error": [
+              {
+                "statusCode": 500,
+                "source": "Phone Manager API",
+                "createdAt": "2026-03-13T19:30:08.864Z"
+              }
+            ],
+            "order": "69b465bf5d699d5f08d5dccd"
+          },
+          "createdAt": "2026-03-04T16:23:01.667Z",
+          "updatedAt": "2026-03-13T19:30:08.287Z",
+          "errorHistory": [
+            {
+              "createdAt": "2026-03-04T16:23:04.412Z",
+              "source": "Claro API",
+              "message": "Conflict | Item already exists in collection.",
+              "statusCode": 409
+            },
+            {
+              "statusCode": 500,
+              "source": "Phone Manager API",
+              "createdAt": "2026-03-13T19:30:08.864Z"
+            }
+          ],
+          "saleId": "4440876"
+        }
+      }
+    },
+    "statusCode": 500
+  },
+  {
+    "sessionId": "92d48e5a-e5c3-47ae-99bd-d37f49098c7b-1772649171028",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "50e7426a-1ae0-482d-b9f1-13ba690d55f6",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:30:18.771Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "c14c8d8a-5c52-4784-9e9f-1de0810cd510-1772714053120",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "f31dd860-c5c3-4551-9c55-21aff4faeafd",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:31:31.262Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmmcf3cim00c1f0q96xzd3ff1",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "1dfec11f-348b-47de-a114-0a4cd337ecfe",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:31:51.439Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmm95rc9o005ftnq9013pdigm",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "96c5f718-41fd-41fb-843d-7d5badc9dd72",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:32:00.438Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmmopszli017f9vq9ew81a909",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "6bb01929-149e-43ee-9479-3a0a8ad38026",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "phoneManagerError": {
+      "statusCode": 500,
+      "error": {}
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:32:10.473Z"
+        },
+        {
+          "statusCode": 409,
+          "source": "Phone Manager API",
+          "createdAt": "2026-03-13T19:32:10.959Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmmm2klge007og1q9eznp2grj",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "0ccd7581-349a-4e65-a90f-443d925f7461",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:32:20.373Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmmp3rubm00ujc2q98x9u2sgy",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "3a1efae9-e352-4b14-a1cb-5a13ec04ab57",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T19:32:30.702Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  }
+]

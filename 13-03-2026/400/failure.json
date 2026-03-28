@@ -1,0 +1,573 @@
+[
+  {
+    "sessionId": "cmm9fk11u00g0qjq9hfwnhxyb",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "f15e0e37-3590-441b-b7e3-978ab093a19e",
+      "error": {
+        "httpCode": "400",
+        "errorCode": "API-MINDPRODUCTORDERS-400",
+        "message": "Bad Request",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 400
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Claro API",
+          "message": "Bad Request",
+          "createdAt": "2026-03-13T17:10:11.707Z"
+        }
+      ]
+    },
+    "statusCode": 400
+  },
+  {
+    "sessionId": "cmmkrjxyz003fa1q9dmkn9ut8",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "d23e19c3-0b99-4323-8e64-10c8ada2090a",
+      "error": {
+        "httpCode": "400",
+        "errorCode": "API-MINDPRODUCTORDERS-400",
+        "message": "Bad Request",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 400
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Claro API",
+          "message": "Bad Request",
+          "createdAt": "2026-03-13T17:10:15.168Z"
+        }
+      ]
+    },
+    "statusCode": 400
+  },
+  {
+    "sessionId": "cmmicby0c007plpq9a5ra7zc9",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "f6aaa0b7-7b42-41cf-a9a8-329157eceb34",
+      "error": {
+        "httpCode": "400",
+        "errorCode": "API-MINDPRODUCTORDERS-400",
+        "message": "Bad Request",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 400
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Claro API",
+          "message": "Bad Request",
+          "createdAt": "2026-03-13T17:10:25.882Z"
+        }
+      ]
+    },
+    "statusCode": 400
+  },
+  {
+    "sessionId": "cmmjxwr6800eyquq9194g482e",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "ee4d44c0-2d41-4e34-a411-acbd8031ff1a",
+      "error": {
+        "httpCode": "400",
+        "errorCode": "API-MINDPRODUCTORDERS-400",
+        "message": "Bad Request",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 400
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Claro API",
+          "message": "Bad Request",
+          "createdAt": "2026-03-13T17:10:36.014Z"
+        }
+      ]
+    },
+    "statusCode": 400
+  },
+  {
+    "sessionId": "cmm98ut0m00bneeq9eije01ny",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "86350fb4-4898-4b7a-9cee-8423c7515d9c",
+      "error": {
+        "httpCode": "400",
+        "errorCode": "API-MINDPRODUCTORDERS-400",
+        "message": "Bad Request",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 400
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Claro API",
+          "message": "Bad Request",
+          "createdAt": "2026-03-13T17:10:46.023Z"
+        }
+      ]
+    },
+    "statusCode": 400
+  },
+  {
+    "sessionId": "9879be77-59a2-4770-a04c-1ae6be66a501",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "29a237dd-0c06-4a94-9ec8-baccf0316045",
+      "error": {
+        "httpCode": "400",
+        "errorCode": "API-MINDPRODUCTORDERS-400",
+        "message": "Bad Request",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 400
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Claro API",
+          "message": "Bad Request",
+          "createdAt": "2026-03-13T17:10:55.682Z"
+        }
+      ]
+    },
+    "statusCode": 400
+  },
+  {
+    "sessionId": "cmmddpn6j018sw2q958ivafor",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "73993012-9f78-45c9-ab5b-f57349fb3ee5",
+      "error": {
+        "httpCode": "400",
+        "errorCode": "API-MINDPRODUCTORDERS-400",
+        "message": "Bad Request",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 400
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Claro API",
+          "message": "Bad Request",
+          "createdAt": "2026-03-13T17:11:09.852Z"
+        }
+      ]
+    },
+    "statusCode": 400
+  },
+  {
+    "sessionId": "cmmdxm4oe00cavnq9dshpezvv",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "750a79fc-68bb-4d15-8c7f-20b452919d45",
+      "error": {
+        "httpCode": "400",
+        "errorCode": "API-MINDPRODUCTORDERS-400",
+        "message": "Bad Request",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 400
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Claro API",
+          "message": "Bad Request",
+          "createdAt": "2026-03-13T17:11:15.572Z"
+        }
+      ]
+    },
+    "statusCode": 400
+  },
+  {
+    "sessionId": "cmm9n3yh80029kjq9hxktbwhx",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "af3e2d6d-7f9a-45f9-afe1-30d8ad3e3b38",
+      "error": {
+        "httpCode": "400",
+        "errorCode": "API-MINDPRODUCTORDERS-400",
+        "message": "Bad Request",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 400
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Claro API",
+          "message": "Bad Request",
+          "createdAt": "2026-03-13T17:11:26.004Z"
+        }
+      ]
+    },
+    "statusCode": 400
+  },
+  {
+    "sessionId": "cmmm5jr79001xrwq9h2us1wok",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "dad3b50a-8220-4be6-9687-0ef5fb823b90",
+      "error": {
+        "httpCode": "400",
+        "errorCode": "API-MINDPRODUCTORDERS-400",
+        "message": "Bad Request",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 400
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Claro API",
+          "message": "Bad Request",
+          "createdAt": "2026-03-13T17:11:35.814Z"
+        }
+      ]
+    },
+    "statusCode": 400
+  },
+  {
+    "sessionId": "944ebeeb-2ad1-4cd7-b333-322fa484cfcc",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "b7103cd3-e572-4b57-bcd9-1a87d661d480",
+      "error": {
+        "httpCode": "400",
+        "errorCode": "API-MINDPRODUCTORDERS-400",
+        "message": "Bad Request",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 400
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Claro API",
+          "message": "Bad Request",
+          "createdAt": "2026-03-13T17:11:45.304Z"
+        }
+      ]
+    },
+    "statusCode": 400
+  },
+  {
+    "sessionId": "cmme9m80201266vq9arob1ldw",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "df14c87d-2e61-4e2e-9b6a-fe5ab683c4a9",
+      "error": {
+        "httpCode": "400",
+        "errorCode": "API-MINDPRODUCTORDERS-400",
+        "message": "Bad Request",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 400
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Claro API",
+          "message": "Bad Request",
+          "createdAt": "2026-03-13T17:11:56.188Z"
+        }
+      ]
+    },
+    "statusCode": 400
+  },
+  {
+    "sessionId": "cmm9f7pr600dtvhq9d1f46nx2",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "aa534eff-fa9b-495d-93e4-d7a1c67a0b0d",
+      "error": {
+        "httpCode": "400",
+        "errorCode": "API-MINDPRODUCTORDERS-400",
+        "message": "Bad Request",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 400
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Claro API",
+          "message": "Bad Request",
+          "createdAt": "2026-03-13T17:12:06.336Z"
+        }
+      ]
+    },
+    "statusCode": 400
+  },
+  {
+    "sessionId": "cmml9hja500cbgeq95d2je0kd",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "f27cee5e-86a4-4aa9-8a33-25a96a49293d",
+      "error": {
+        "httpCode": "400",
+        "errorCode": "API-MINDPRODUCTORDERS-400",
+        "message": "Bad Request",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 400
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Claro API",
+          "message": "Bad Request",
+          "createdAt": "2026-03-13T17:12:15.985Z"
+        }
+      ]
+    },
+    "statusCode": 400
+  },
+  {
+    "sessionId": "cmmkyejig00ejocq96d5r069i",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "94d9c66b-4797-4b87-93a8-946e9abe5d32",
+      "error": {
+        "httpCode": "400",
+        "errorCode": "API-MINDPRODUCTORDERS-400",
+        "message": "Bad Request",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 400
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Claro API",
+          "message": "Bad Request",
+          "createdAt": "2026-03-13T17:12:25.807Z"
+        }
+      ]
+    },
+    "statusCode": 400
+  },
+  {
+    "sessionId": "cmmj6w0ha0023d5q92pn5hjj6",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "96642753-5de6-4e0b-a663-1ea59b81e78f",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-03-13T17:12:36.764Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmmc5lq8z00kr22q96qydg5tx",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "4bc7dc02-84aa-4e0f-a31a-3f39cf1a6e72",
+      "error": {
+        "httpCode": "400",
+        "errorCode": "API-MINDPRODUCTORDERS-400",
+        "message": "Bad Request",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 400
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Claro API",
+          "message": "Bad Request",
+          "createdAt": "2026-03-13T17:12:45.371Z"
+        }
+      ]
+    },
+    "statusCode": 400
+  },
+  {
+    "sessionId": "cmmnfzklx00gzlvq99piedalv",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "6982d4c2-d0b4-4620-8e1b-b657a50248ca",
+      "error": {
+        "httpCode": "400",
+        "errorCode": "API-MINDPRODUCTORDERS-400",
+        "message": "Bad Request",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 400
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Claro API",
+          "message": "Bad Request",
+          "createdAt": "2026-03-13T17:12:56.196Z"
+        }
+      ]
+    },
+    "statusCode": 400
+  },
+  {
+    "sessionId": "830fffd9-59dc-4525-b8b3-b6769fd7b470",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "7d1388b3-e276-4683-bc2c-fe8bb3812a33",
+      "error": {
+        "httpCode": "400",
+        "errorCode": "API-MINDPRODUCTORDERS-400",
+        "message": "Bad Request",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 400
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Claro API",
+          "message": "Bad Request",
+          "createdAt": "2026-03-13T17:13:05.409Z"
+        }
+      ]
+    },
+    "statusCode": 400
+  }
+]

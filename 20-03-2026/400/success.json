@@ -1,0 +1,35 @@
+[
+  {
+    "sessionId": "cmmjxwr6800eyquq9194g482e",
+    "isSuccess": false,
+    "responseStatus": {
+      "isValid": true,
+      "error": [],
+      "order": "69bd90765c7f6dd610766fb1"
+    },
+    "statusCode": 201
+  },
+  {
+    "sessionId": "1d32761d-e5f2-44f9-8d51-376d55ad1a4a",
+    "isSuccess": false,
+    "phoneManagerError": {
+      "statusCode": 400,
+      "error": {
+        "message": "One or more fields does not match the required format - address.installation.number: O campo não corresponde ao formato exigido."
+      }
+    },
+    "responseStatus": {
+      "isValid": true,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Phone Manager API",
+          "message": "One or more fields does not match the required format - address.installation.number: O campo não corresponde ao formato exigido.",
+          "createdAt": "2026-03-20T18:25:14.728Z"
+        }
+      ],
+      "order": "69b963b0fbd86f54a04e01d3"
+    },
+    "statusCode": 400
+  }
+]

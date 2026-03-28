@@ -1,0 +1,25 @@
+[
+  {
+    "sessionId": "cml849bb400cr5nq9eanzd92a",
+    "isSuccess": false,
+    "phoneManagerError": {
+      "statusCode": 400,
+      "error": {
+        "message": "One or more fields does not match the required format - address.installation.neighborhood: O campo não deve exceder o valor máximo de caracteres."
+      }
+    },
+    "responseStatus": {
+      "isValid": true,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Phone Manager API",
+          "message": "One or more fields does not match the required format - address.installation.neighborhood: O campo não deve exceder o valor máximo de caracteres.",
+          "createdAt": "2026-02-28T14:54:51.364Z"
+        }
+      ],
+      "order": "6983a071e7b07e1cd6a16a2b"
+    },
+    "statusCode": 400
+  }
+]

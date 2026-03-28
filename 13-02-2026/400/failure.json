@@ -1,0 +1,688 @@
+[
+  {
+    "sessionId": "cmlay5qwg00708hq99c9c1jdg",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "82bb4157-82f2-4c4c-a938-6ecef8b3ba98",
+      "error": {
+        "httpCode": "400",
+        "errorCode": "API-MINDPRODUCTORDERS-400",
+        "message": "Bad Request",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 400
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Claro API",
+          "message": "Bad Request",
+          "createdAt": "2026-02-13T18:34:37.128Z"
+        }
+      ]
+    },
+    "statusCode": 400
+  },
+  {
+    "sessionId": "cml3zuhhg00524lq92n6wfcv9",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "a436032d-6d8c-4670-8e7d-6256efe1665c",
+      "error": {
+        "httpCode": "400",
+        "errorCode": "API-MINDPRODUCTORDERS-400",
+        "message": "Bad Request",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 400
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Claro API",
+          "message": "Bad Request",
+          "createdAt": "2026-02-13T18:34:47.366Z"
+        }
+      ]
+    },
+    "statusCode": 400
+  },
+  {
+    "sessionId": "2a902d42-043e-4e17-8258-9fa1b53b9aca-1770079609611",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "33081898-21bd-477e-9401-bda18ed1521d",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-02-13T18:34:58.147Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cml5h5fi5006pczq90vvagtwi",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "dfa9b55e-973d-476f-b93b-b977825a9174",
+      "error": {
+        "httpCode": "400",
+        "errorCode": "API-MINDPRODUCTORDERS-400",
+        "message": "Bad Request",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 400
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Claro API",
+          "message": "Bad Request",
+          "createdAt": "2026-02-13T18:35:07.015Z"
+        }
+      ]
+    },
+    "statusCode": 400
+  },
+  {
+    "sessionId": "cml5ujsge004km5q9awsefabt",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "47103459-d71d-4a38-a02d-e8d5219456a7",
+      "error": {
+        "httpCode": "400",
+        "errorCode": "API-MINDPRODUCTORDERS-400",
+        "message": "Bad Request",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 400
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Claro API",
+          "message": "Bad Request",
+          "createdAt": "2026-02-13T18:35:17.769Z"
+        }
+      ]
+    },
+    "statusCode": 400
+  },
+  {
+    "sessionId": "cml5fvgw8006dt1q9e8sd8syw",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "0dd3edb1-0b5a-41c9-b556-50b58d9b95cc",
+      "error": {
+        "httpCode": "400",
+        "errorCode": "API-MINDPRODUCTORDERS-400",
+        "message": "Bad Request",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 400
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Claro API",
+          "message": "Bad Request",
+          "createdAt": "2026-02-13T18:35:27.245Z"
+        }
+      ]
+    },
+    "statusCode": 400
+  },
+  {
+    "sessionId": "cml58kukz001cvkq9d9g7ac4y",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "6792fd14-901f-4f7e-9320-920932a3175d",
+      "error": {
+        "httpCode": "400",
+        "errorCode": "API-MINDPRODUCTORDERS-400",
+        "message": "Bad Request",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 400
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Claro API",
+          "message": "Bad Request",
+          "createdAt": "2026-02-13T18:35:37.360Z"
+        }
+      ]
+    },
+    "statusCode": 400
+  },
+  {
+    "sessionId": "11488e33-60f0-443b-9d5a-a3fa2e61d780",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "9ae62711-5681-4b0c-8d73-29bc3d18b3e6",
+      "error": {
+        "httpCode": "400",
+        "errorCode": "API-MINDPRODUCTORDERS-400",
+        "message": "Bad Request",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 400
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Claro API",
+          "message": "Bad Request",
+          "createdAt": "2026-02-13T18:35:47.557Z"
+        }
+      ]
+    },
+    "statusCode": 400
+  },
+  {
+    "sessionId": "cmlb3pmjm00lo6sq9g06m4g61",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "427b34df-dc55-4c79-b2d2-bf4f3025be29",
+      "error": {
+        "httpCode": "400",
+        "errorCode": "API-MINDPRODUCTORDERS-400",
+        "message": "Bad Request",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 400
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Claro API",
+          "message": "Bad Request",
+          "createdAt": "2026-02-13T18:35:57.587Z"
+        }
+      ]
+    },
+    "statusCode": 400
+  },
+  {
+    "sessionId": "cml9pouov00gkycq9aka498lh",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "a2661eb9-c90f-4bc1-84f5-d7d2e507d952",
+      "error": {
+        "httpCode": "400",
+        "errorCode": "API-MINDPRODUCTORDERS-400",
+        "message": "Bad Request",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 400
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Claro API",
+          "message": "Bad Request",
+          "createdAt": "2026-02-13T18:36:07.588Z"
+        }
+      ]
+    },
+    "statusCode": 400
+  },
+  {
+    "sessionId": "cml5l48m1001enkq9e1p677ye",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "398c1726-fcb2-44c6-940d-0e1d348c33c5",
+      "error": {
+        "httpCode": "400",
+        "errorCode": "API-MINDPRODUCTORDERS-400",
+        "message": "Bad Request",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 400
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Claro API",
+          "message": "Bad Request",
+          "createdAt": "2026-02-13T18:36:17.374Z"
+        }
+      ]
+    },
+    "statusCode": 400
+  },
+  {
+    "sessionId": "4688e14b-d975-4001-a0b0-348152f13c68",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "a6ff2d96-6f7f-4961-b902-438b40f0e1d1",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-02-13T18:36:27.684Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cmkzoe7wz0099s3q9c94lefo8",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "b00d4c6a-1087-48f3-9780-f5fb2395df5f",
+      "error": {
+        "httpCode": "400",
+        "errorCode": "API-MINDPRODUCTORDERS-400",
+        "message": "Bad Request",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 400
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Claro API",
+          "message": "Bad Request",
+          "createdAt": "2026-02-13T18:36:37.740Z"
+        }
+      ]
+    },
+    "statusCode": 400
+  },
+  {
+    "sessionId": "02b34d83-4471-4761-81a6-cd1801599619-1770049051455",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "3d067d2d-2f97-4412-ab66-e97143d2d235",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "phoneManagerError": {
+      "statusCode": 400,
+      "error": {
+        "message": "One or more fields does not match the required format - payment.monthly.monthly.bankId: O campo é obrigatório, payment.monthly.monthly.accountNumber: O campo é obrigatório."
+      }
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-02-13T18:36:47.795Z"
+        },
+        {
+          "statusCode": 409,
+          "source": "Phone Manager API",
+          "message": "One or more fields does not match the required format - payment.monthly.monthly.bankId: O campo é obrigatório, payment.monthly.monthly.accountNumber: O campo é obrigatório.",
+          "createdAt": "2026-02-13T18:36:47.884Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "02b34d83-4471-4761-81a6-cd1801599619-1770042748852",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "e6fe152f-b90d-44a0-86b0-58f66af503db",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "phoneManagerError": {
+      "statusCode": 400,
+      "error": {
+        "message": "One or more fields does not match the required format - payment.monthly.monthly.bankId: O campo é obrigatório, payment.monthly.monthly.agencyNumber: O campo é obrigatório, payment.monthly.monthly.accountNumber: O campo é obrigatório."
+      }
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-02-13T18:36:57.852Z"
+        },
+        {
+          "statusCode": 409,
+          "source": "Phone Manager API",
+          "message": "One or more fields does not match the required format - payment.monthly.monthly.bankId: O campo é obrigatório, payment.monthly.monthly.agencyNumber: O campo é obrigatório, payment.monthly.monthly.accountNumber: O campo é obrigatório.",
+          "createdAt": "2026-02-13T18:36:57.940Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cml6tkgen002hjsq9e0lf9n6z",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "bebaaa7f-0960-4b4b-bbb9-b9abf0a57707",
+      "error": {
+        "httpCode": "400",
+        "errorCode": "API-MINDPRODUCTORDERS-400",
+        "message": "Bad Request",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 400
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Claro API",
+          "message": "Bad Request",
+          "createdAt": "2026-02-13T18:37:07.320Z"
+        }
+      ]
+    },
+    "statusCode": 400
+  },
+  {
+    "sessionId": "02b34d83-4471-4761-81a6-cd1801599619-1770047943830",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "b9581f8f-e82b-4b35-9ffe-414b1da663c8",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "phoneManagerError": {
+      "statusCode": 400,
+      "error": {
+        "message": "One or more fields does not match the required format - payment.monthly.monthly.bankId: O campo é obrigatório, payment.monthly.monthly.agencyNumber: O campo é obrigatório, payment.monthly.monthly.accountNumber: O campo é obrigatório."
+      }
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-02-13T18:37:17.769Z"
+        },
+        {
+          "statusCode": 409,
+          "source": "Phone Manager API",
+          "message": "One or more fields does not match the required format - payment.monthly.monthly.bankId: O campo é obrigatório, payment.monthly.monthly.agencyNumber: O campo é obrigatório, payment.monthly.monthly.accountNumber: O campo é obrigatório.",
+          "createdAt": "2026-02-13T18:37:17.851Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "2a902d42-043e-4e17-8258-9fa1b53b9aca-1770079381251",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "7e1f907d-d15c-4d0d-95d3-467019f60f61",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-02-13T18:37:27.485Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "02b34d83-4471-4761-81a6-cd1801599619-1770048025017",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "1e1813e8-7681-4f9d-b923-2943e940af21",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "phoneManagerError": {
+      "statusCode": 400,
+      "error": {
+        "message": "One or more fields does not match the required format - payment.monthly.monthly.bankId: O campo é obrigatório, payment.monthly.monthly.agencyNumber: O campo é obrigatório, payment.monthly.monthly.accountNumber: O campo é obrigatório."
+      }
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-02-13T18:38:09.077Z"
+        },
+        {
+          "statusCode": 409,
+          "source": "Phone Manager API",
+          "message": "One or more fields does not match the required format - payment.monthly.monthly.bankId: O campo é obrigatório, payment.monthly.monthly.agencyNumber: O campo é obrigatório, payment.monthly.monthly.accountNumber: O campo é obrigatório.",
+          "createdAt": "2026-02-13T18:38:09.162Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "4688e14b-d975-4001-a0b0-348152f13c69",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "c9e6e931-8f35-4075-a307-e8ecb68b7181",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-02-13T18:38:18.857Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  },
+  {
+    "sessionId": "cml8dotws006uojq9dk46at2e",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "61e941c0-2036-4082-ac90-4ef38ecca355",
+      "error": {
+        "httpCode": "400",
+        "errorCode": "API-MINDPRODUCTORDERS-400",
+        "message": "Bad Request",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 400
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Claro API",
+          "message": "Bad Request",
+          "createdAt": "2026-02-13T18:38:38.820Z"
+        }
+      ]
+    },
+    "statusCode": 400
+  }
+]

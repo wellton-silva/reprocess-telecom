@@ -1,0 +1,88 @@
+[
+  {
+    "sessionId": "cml849bb400cr5nq9eanzd92a",
+    "isSuccess": false,
+    "phoneManagerError": {
+      "statusCode": 400,
+      "error": {
+        "message": "One or more fields does not match the required format - address.installation.neighborhood: O campo não deve exceder o valor máximo de caracteres."
+      }
+    },
+    "responseStatus": {
+      "isValid": true,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Phone Manager API",
+          "message": "One or more fields does not match the required format - address.installation.neighborhood: O campo não deve exceder o valor máximo de caracteres.",
+          "createdAt": "2026-02-20T17:21:00.613Z"
+        }
+      ],
+      "order": "6983a071e7b07e1cd6a16a2b"
+    },
+    "statusCode": 400
+  },
+  {
+    "sessionId": "cmljoqsh9014s8eq95b5sd34m",
+    "isSuccess": false,
+    "responseStatus": {
+      "isValid": true,
+      "error": [],
+      "order": "699898261649d5de114998fa"
+    },
+    "statusCode": 201
+  },
+  {
+    "sessionId": "cmlljl75g01c5e6q9fwik2ul4",
+    "isSuccess": false,
+    "responseStatus": {
+      "isValid": true,
+      "error": [],
+      "order": "6998989e1649d5de11499aa7"
+    },
+    "statusCode": 201
+  },
+  {
+    "sessionId": "cmlpkgqxw0042jlq98536fn1y",
+    "isSuccess": false,
+    "responseStatus": {
+      "isValid": true,
+      "error": [],
+      "order": "6998995c1649d5de11499e3e"
+    },
+    "statusCode": 201
+  },
+  {
+    "sessionId": "6deb4581-8dd8-4a9f-bdae-a855493ef9ad",
+    "isSuccess": false,
+    "phoneManagerError": {
+      "statusCode": 400,
+      "error": {
+        "message": "One or more fields does not match the required format - address.installation.number: O campo não corresponde ao formato exigido."
+      }
+    },
+    "responseStatus": {
+      "isValid": true,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Phone Manager API",
+          "message": "One or more fields does not match the required format - address.installation.number: O campo não corresponde ao formato exigido.",
+          "createdAt": "2026-02-20T17:27:00.418Z"
+        }
+      ],
+      "order": "6982348d7b4f2483bf69fbed"
+    },
+    "statusCode": 400
+  },
+  {
+    "sessionId": "cmlm98rcf00sjgoq9gr5g6uhj",
+    "isSuccess": false,
+    "responseStatus": {
+      "isValid": true,
+      "error": [],
+      "order": "6998998e5b8864ddc467d049"
+    },
+    "statusCode": 201
+  }
+]

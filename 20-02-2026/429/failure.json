@@ -1,0 +1,33 @@
+[
+  {
+    "sessionId": "54f2fd17-b13e-4bde-ad38-27b75c86cd94-1771010528944",
+    "isSuccess": false,
+    "claroError": {
+      "apiVersion": "1;2024-07-22",
+      "transactionId": "80a1a6eb-8b1c-46ac-ab5f-1eb3626490af",
+      "error": {
+        "httpCode": "409",
+        "errorCode": "API-MINDPRODUCTORDERS-409",
+        "message": "Conflict",
+        "detailedMessage": "Item already exists in collection.",
+        "link": {
+          "href": "https://api.claro.com.br/docs",
+          "rel": "related"
+        }
+      },
+      "statusCode": 409
+    },
+    "responseStatus": {
+      "isValid": false,
+      "error": [
+        {
+          "statusCode": 409,
+          "source": "Claro API",
+          "message": "Conflict | Item already exists in collection.",
+          "createdAt": "2026-02-20T17:39:23.977Z"
+        }
+      ]
+    },
+    "statusCode": 409
+  }
+]

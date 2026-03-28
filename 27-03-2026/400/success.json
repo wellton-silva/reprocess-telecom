@@ -1,0 +1,81 @@
+[
+  {
+    "sessionId": "cmn940dsw00x5booad7186lmx",
+    "isSuccess": false,
+    "phoneManagerError": {
+      "statusCode": 400,
+      "error": {
+        "message": "One or more fields does not match the required format - address.installation.number: O campo não corresponde ao formato exigido."
+      }
+    },
+    "responseStatus": {
+      "isValid": true,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Phone Manager API",
+          "message": "One or more fields does not match the required format - address.installation.number: O campo não corresponde ao formato exigido.",
+          "createdAt": "2026-03-27T18:06:38.563Z"
+        }
+      ],
+      "order": "69c6c32e8a054fd94fbe1ace"
+    },
+    "statusCode": 400
+  },
+  {
+    "sessionId": "28c3e361-3fe4-4f16-951e-96791ff4384e",
+    "isSuccess": false,
+    "phoneManagerError": {
+      "statusCode": 400,
+      "error": {
+        "message": "One or more fields does not match the required format - address.installation.number: O campo não corresponde ao formato exigido."
+      }
+    },
+    "responseStatus": {
+      "isValid": true,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Phone Manager API",
+          "message": "One or more fields does not match the required format - address.installation.number: O campo não corresponde ao formato exigido.",
+          "createdAt": "2026-03-27T18:06:58.418Z"
+        }
+      ],
+      "order": "69c67bf926dd29a547211058"
+    },
+    "statusCode": 400
+  },
+  {
+    "sessionId": "cmmqqiyyp02dfjpq98yiphuax",
+    "isSuccess": false,
+    "responseStatus": {
+      "isValid": true,
+      "error": [],
+      "order": "69c6c78abb5794682c5e392b"
+    },
+    "statusCode": 201
+  },
+  {
+    "sessionId": "1d32761d-e5f2-44f9-8d51-376d55ad1a4a",
+    "isSuccess": false,
+    "phoneManagerError": {
+      "statusCode": 400,
+      "error": {
+        "message": "One or more fields does not match the required format - address.installation.number: O campo não corresponde ao formato exigido."
+      }
+    },
+    "responseStatus": {
+      "isValid": true,
+      "error": [
+        {
+          "statusCode": 400,
+          "source": "Phone Manager API",
+          "message": "One or more fields does not match the required format - address.installation.number: O campo não corresponde ao formato exigido.",
+          "createdAt": "2026-03-27T18:08:28.452Z"
+        }
+      ],
+      "order": "69b963b0fbd86f54a04e01d3"
+    },
+    "statusCode": 400
+  }
+]
